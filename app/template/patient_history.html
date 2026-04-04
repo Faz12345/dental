@@ -1,0 +1,37 @@
+{% extends "base.html" %}
+
+{% block title %}Patient History - {{ doctor_name }}{% endblock %}
+
+{% block content %}
+<div class="d-flex justify-content-between align-items-center mb-4">
+    <h2><i class="fas fa-history text-primary me-2"></i>Patient History</h2>
+</div>
+
+<div class="row">
+    <div class="col-md-4">
+        <div class="card shadow">
+            <div class="card-header">
+                <h6 class="mb-0">Patients</h6>
+            </div>
+            <div class="card-body p-0">
+                <div class="list-group list-group-flush">
+                    {% for patient in patients %}
+                    <a href="/patient-history/{{ patient.id }}" 
+                       class="list-group-item list-group-item-action {% if patient.id|string == patient_id|string %}active{% endif %}">
+                        {{ patient.name }}
+                        <small class="d-block text-muted">{{ patient.phone }}</small>
+                    </a>
+                    {% endfor %}
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <div class="col-md-8">
+        {% if patient %}
+        <div class="card shadow mb-4">
+            <div class="card-body">
+                <h5>{{ patient.name }}</h5>
+                <p class="text-muted mb-0">{{ patient.phone }}</p>
+                {% if patient.email %}
+                <p

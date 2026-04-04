@@ -1,0 +1,64 @@
+:root {
+    --primary-color: #0d6efd;
+    --secondary-color: #6c757d;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+}
+
+.card {
+    border: none;
+    border-radius: 15px;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 20px 40px rgba(0,0,0,0.1) !important;
+}
+
+.navbar-brand {
+    font-size: 1.5rem !important;
+}
+
+.btn-primary {
+    background: linear-gradient(45deg, var(--primary-color), #0b5ed7);
+    border: none;
+    border-radius: 10px;
+    padding: 12px 30px;
+    font-weight: 600;
+}
+
+.btn-primary:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 20px rgba(13,110,253,0.3);
+}
+
+.table-hover tbody tr:hover {
+    background-color: rgba(13,110,253,0.05);
+}
+
+.list-group-item.active {
+    background-color: var(--primary-color);
+    border-color: var(--primary-color);
+}
+
+.badge {
+    font-size: 0.75em;
+    padding: 0.5em 0.8em;
+}
+
+.fa-tooth {
+    color: #ff6b6b;
+}
+
+footer {
+    margin-top: auto;
+}
+
+.alert {
+    border-radius: 10px;
+    border: none;
+}
